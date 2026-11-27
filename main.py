@@ -10,7 +10,9 @@ import os
 from pathlib import Path
 
 # The whole entry: one line, under 200 characters.
-LINE = 'I tried to text my boss “I quit” but autocorrect sent “I quilt,” and now I owe the entire office a blanket by Friday.'
+# Revised on a second pass: tacking on the matching pillow shams
+# escalates the consequence one step past the blanket, which sells it.
+LINE = 'I tried to text my boss “I quit” but autocorrect sent “I quilt,” and now I owe the entire office a blanket by Friday — plus matching pillow shams.'
 
 
 def main() -> None:
